@@ -38,7 +38,7 @@ amazon-sales-analysis/
 ## 1️⃣ Cloner le repository
 
 ```bash
-git clone https://github.com/TON-USERNAME/amazon-sales-analysis.git
+git clone https://github.com/Dr-Lab1/Amazon-Sales-Data-Analysis.git
 cd amazon-sales-analysis
 ```
 
@@ -81,7 +81,7 @@ jupyter notebook
 Puis ouvrir :
 
 ```
-notebooks/exploration.ipynb
+app.ipynb
 ```
 
 ---
